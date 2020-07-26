@@ -4,7 +4,7 @@
 - [Email](mailto:ola@neni.dev)
 - [Telegram](https://t.me/nenitf)
 
-# Projetos
+# Projetos :triangular_ruler:
 
 - [Github](http://github.com/nenitf)
 - [Gitlab](http://gitlab.com/nenitf)
@@ -24,5 +24,5 @@
 - [Itch](https://nenitf.itch.io)
 - [Game Jolt](https://gamejolt.com/@nenitf)
 
-# Design :triangular_ruler:
+# Design :eyeglasses:
 - [Piskelapp](https://www.piskelapp.com/user/5625764215521280)
