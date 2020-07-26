@@ -1,17 +1,15 @@
-# Links
-
-## Contato
+# Contato
 
 - [Linkedin](http://linkedin.com/in/nenitf)
 - [Email](mailto:ola@neni.dev)
 - [Telegram](https://t.me/nenitf)
 
-## Projetos
+# Projetos
 - [Github](http://github.com/nenitf)
 - [Gitlab](http://gitlab.com/nenitf)
 - [CodeSandBox](https://codesandbox.io/u/nenitf)
 
-## Programação casual
+# Programação casual
 
 - [HackerRank](https://www.hackerrank.com/nenitf)
 - [CodeSignal](https://app.codesignal.com/profile/nenitf)
@@ -19,10 +17,10 @@
 - [Replit](https://repl.it/@nenitf)
 - [Codepen](https://codepen.io/nenitf)
 
-## Game dev
+# Game dev
 
 - [Itch](https://nenitf.itch.io)
 - [Game Jolt](https://gamejolt.com/@nenitf)
 
-## Design
+# Design
 - [Piskelapp](https://www.piskelapp.com/user/5625764215521280)
